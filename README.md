@@ -35,9 +35,8 @@ Not: `model.zip` depoya eklenmemiştir, ilk çalıştırmada eğitilmesi gerekir
 - Hata yönetimi: veri seti klasörü, model dosyası veya görüntü bulunamazsa uyarı mesajı
 
 ## Ekran Görüntüleri
-![Kedi tahmini](screenshots/screenshot1.png)
-![Köpek tahmini](screenshots/screenshot2.png)
-
+![Kedi tahmini](screenshots/ekran1.png)
+![Köpek tahmini](screenshots/ekran2.png)
 ## Bilinen Sınırlamalar / Geliştirme Notları
 - Veri seti yolu kodda sabit yazılmıştır.
 - Eğitim CPU'da yapıldığı için süre kısaltmak adına küçük bir alt küme kullanılmıştır.
